@@ -1,0 +1,15 @@
+{
+    "name": "PizzaTime",
+    "short_name": "PizzaTime",
+    "description": "Вкуснейшая пицца у вас дома за 30 минут! Сочная, с хрустящей корочкой и щедрой начинкой. Доставка 24/7. Заказывайте!",
+    "display": "standalone",
+    "background_color": "#000",
+    "theme_color": "#000",
+    "icons": [
+        {
+            "src": "favicon.png",
+            "sizes": "64x64",
+            "type": "image/png"
+        }
+    ]
+}

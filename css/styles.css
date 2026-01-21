@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    font-family: "Rubik", sans-serif;
+}
+
+
+.pizza-time-logo {
+    font-weight: 700;
+}
+
+body{
+    background: url(../assets/bg.png) no-repeat fixed center;
+    backdrop-filter: blur(8px);
+}
+
+
